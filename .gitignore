@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# pawsim 生成的数据集与编译产物
+data/
+/pawsim
+*.out

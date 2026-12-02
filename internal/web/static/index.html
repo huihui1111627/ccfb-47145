@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>pawsim — 时间戳静默丢包仿真</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>pawsim <span class="sub">TCP 时间戳 × tw_recycle 静默丢包仿真诊断</span></h1>
+</header>
+<nav>
+  <button data-tab="overview" class="active">总览</button>
+  <button data-tab="egresses">出口与主机时间戳</button>
+  <button data-tab="timeline">建连时间线</button>
+  <button data-tab="scenarios">修复做法对比</button>
+  <button data-tab="diagnosis">反推诊断</button>
+  <button data-tab="verify">验收对账</button>
+  <button data-tab="scan">内核参数扫描</button>
+</nav>
+<main>
+  <section id="overview" class="tab active"></section>
+  <section id="egresses" class="tab"></section>
+  <section id="timeline" class="tab"></section>
+  <section id="scenarios" class="tab"></section>
+  <section id="diagnosis" class="tab"></section>
+  <section id="verify" class="tab"></section>
+  <section id="scan" class="tab"></section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
